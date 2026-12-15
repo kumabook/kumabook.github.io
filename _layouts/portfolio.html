@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · Hiroki Kumamoto</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:title" content="{{ page.title | escape }} · Hiroki Kumamoto">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="{{ '/images/kumabook.jpg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/css/portfolio.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <main id="main">
+    {% unless page.home %}<a href="{{ '/' | relative_url }}">← kumabook</a>{% endunless %}
+    {{ content }}
+  </main>
+  <footer>
+    <small>© {{ site.time | date: '%Y' }} Hiroki Kumamoto</small>
+    <a href="#main">↑ ページの先頭へ</a>
+  </footer>
+</body>
+</html>

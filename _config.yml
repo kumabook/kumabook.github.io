@@ -1,21 +1,15 @@
 kramdown:
   input: GFM
   hard_wrap: false
-gems:
- - jekyll-gist
- - jekyll-paginate
-name: Keep Tryin'!  Keep Seachin'!
+name: kumabook
 markdown: kramdown
-description: hiroki kumamoto's blog
+description: Hiroki Kumamoto / kumabook — iOS、Web、オープンソースの制作物と、ものづくりの記録。
 intro: Keep Tryin'!  Keep Seachin'!
-disqus_shortname: kumabook
 port: 2000
 
-paginate: 5
 
 twitter_username: kumabook
 github_username:  kumabook
 exclude: ["Gemfile", "Gemfile.lock", ".gitignore", "tools"]
-permalink: /:year/:i_month/:i_day/:title.html
 
 ga_tracking_id: UA-63569468-1

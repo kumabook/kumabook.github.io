@@ -23,7 +23,7 @@ Now I'm studying about:
 
 I create some software as a hobby.
 
-- The list of my softwares is here [software page](./softwares.html).
+- The list of my softwares is here [software page](./#work).
 - My tech talks is [here](https://kumabook.github.io/slides)
 
 And I'm playing the drums at:

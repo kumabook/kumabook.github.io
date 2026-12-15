@@ -1,0 +1,18 @@
+- title: ブラウザ拡張
+  items:
+    - name: Sticky Notes
+      repo: stickynotes
+      description: Webページに付箋を貼ってメモを残す
+    - name: LGTM for Firefox
+      repo: lgtm-for-firefox
+      description: LGTM画像を選んでプルリクエストに貼り付ける
+    - name: bebop
+      description: EmacsのHelmのようにキーボードでブラウザを操作する
+
+- title: 過去のiOSアプリ
+  items:
+    - name: MusicFav
+      description: 音楽情報を集めるRSSリーダー
+    - name: StickyNotes
+      repo: StickyNotesiOS
+      description: iOS用の付箋アプリ

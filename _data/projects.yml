@@ -1,0 +1,10 @@
+- name: Reattach - tmux remote
+  description: iPhoneやiPadから、いつものtmuxセッションを操作できます。Claude CodeやCodexが許可を求めたら、通知を開いてその場で応答できます。
+  stack: iPhone / iPad / Mac / Apple Watch
+  url: https://apps.apple.com/jp/app/reattach-tmux-remote/id6757171671
+  icon: reattach
+- name: fujilog - ひとりでもみんなとでも
+  description: 音楽フェスで歩いたルートや、その場で感じたことを地図に残せます。仲間とグループを作れば、現在地や投稿も共有できます。
+  stack: iPhone
+  url: https://apps.apple.com/jp/app/fujilog-%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%A7%E3%82%82%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A8%E3%81%A7%E3%82%82/id6790609654
+  icon: fujilog
