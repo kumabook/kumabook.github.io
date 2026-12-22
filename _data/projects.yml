@@ -1,6 +1,7 @@
 - name: Reattach - tmux remote
   description: iPhoneやiPadから、いつものtmuxセッションを操作できます。Claude CodeやCodexが許可を求めたら、通知を開いてその場で応答できます。
   stack: iPhone / iPad / Mac / Apple Watch
+  website: https://reattach.tmux.kumabook.tokyo/ja/
   url: https://apps.apple.com/jp/app/reattach-tmux-remote/id6757171671
   icon: reattach
 - name: fujilog - ひとりでもみんなとでも

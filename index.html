@@ -28,7 +28,12 @@ description: Software Engineer | シンプルで手触りのいいソフト作�
       <small>{{ project.stack }}</small>
     </div>
     <p>{{ project.description }}</p>
-    <a href="{{ project.url }}" aria-label="{{ project.name }} をApp Storeで見る">App Storeで見る ↗</a>
+    <div class="project-links">
+      {% if project.website %}
+      <a href="{{ project.website }}" aria-label="{{ project.name }} の公式サイト">公式サイト ↗</a>
+      {% endif %}
+      <a href="{{ project.url }}" aria-label="{{ project.name }} をApp Storeで見る">App Storeで見る ↗</a>
+    </div>
   </article>
   {% endfor %}
 </section>

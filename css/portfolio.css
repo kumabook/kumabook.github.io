@@ -82,7 +82,7 @@ article img {
 h3 { margin: 0; font-size: 21px; }
 article small { font-size: 13px; }
 article p { margin: 5px 0; font-size: 15px; }
-article a { justify-self: start; }
+.project-links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
 
 #software { scroll-margin-top: 24px; }
 
@@ -118,6 +118,6 @@ footer small { font-size: inherit; }
   nav a { font-size: 13px; }
   article { column-gap: 14px; }
   article img { grid-row: 1; width: 54px; height: 54px; }
-  article p, article a { grid-column: 1 / -1; }
+  article p, .project-links { grid-column: 1 / -1; }
   article p { margin-top: 12px; }
 }
